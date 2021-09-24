@@ -22,7 +22,6 @@ class CreateProductsTable extends Migration
       $table->string('name')->unique()->index();
       $table->text('description')->nullable();
       $table->unsignedBigInteger('count');
-      $table->timestamp('last_updated')->nullable();
       $table->foreignIdFor(Area::class)->constrained();
       $table->foreignIdFor(Statu::class)->constrained();
       $table->foreignIdFor(Category::class)->constrained();
